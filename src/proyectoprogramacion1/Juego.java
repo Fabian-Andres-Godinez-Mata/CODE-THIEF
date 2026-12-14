@@ -138,6 +138,7 @@ public class Juego {
                     Tesoros++;
                     Escenario[PosicionF][PosicionC] = ".";
                     System.out.println("Encontraste un fajo de billetes");
+                    System.out.println("Dinero total: " + Tesoros);
                 } else if (Escenario[PosicionF][PosicionC].equals("!")) {
                     Vidas--;
                     Escenario[PosicionF][PosicionC] = ".";
