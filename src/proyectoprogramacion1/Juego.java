@@ -191,11 +191,13 @@ public class Juego {
 
         if (Vidas == 0) {
             System.out.println("Te arrestaron, Te quedaste sin vidas");
+            System.out.println();
         } else {
             ActualJugador.SumarVictorias();
             System.out.println("Felicitaciones, robo al banco exitoso");
             System.out.println();
         }
+        System.out.println();
         System.out.println("========= PARTIDA TERMINADA ==========");
         System.out.println("Tesoros encontrados: " + Tesoros);
         System.out.println("Vidas restantes: " + Vidas);
