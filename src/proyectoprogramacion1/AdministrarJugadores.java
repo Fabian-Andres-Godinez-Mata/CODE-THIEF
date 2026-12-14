@@ -35,6 +35,7 @@ public class AdministrarJugadores {
 
             if (Nombre.trim().isEmpty()) {
                 System.out.println("El alias no puede estar vacio");
+                System.out.println();
                 return;
             }
             Nombre = Nombre.trim();
@@ -50,6 +51,7 @@ public class AdministrarJugadores {
 
             if (ExisteNombre) {
                 System.out.println("Jugador ya registrado");
+                System.out.println();
             } else {
                 Jugador Nuevo = new Jugador();
                 Nuevo.setNombreJugador(Nombre);
@@ -58,9 +60,11 @@ public class AdministrarJugadores {
                 CantJugadores++;
                 ProximoID++;
                 System.out.println("Jugador registrado con exito");
+                System.out.println();
             }
         } else {
             System.out.println("Capacidad maxima de jugadores alcanzada");
+            System.out.println();
         }
     }
     
@@ -69,6 +73,7 @@ public class AdministrarJugadores {
 
         if (CantJugadores == 0) {
             System.out.println("No hay jugadores registrados");
+            System.out.println();
             return;
         }
         System.out.println("--- TABLA DE INFORMACION ---");
@@ -105,6 +110,7 @@ public class AdministrarJugadores {
         }
         if (!ExisteJugador) {
             System.out.println("No existe este jugador");
+            System.out.println();
         }
     }
     
@@ -123,12 +129,14 @@ public class AdministrarJugadores {
         }
         if (!ExisteJugador) {
             System.out.println("Jugador inexistente");
+            System.out.println();
             return;
         }
         System.out.println("Ingrese un nuevo alias:");
         String NuevoNombre = teclado.nextLine();
         if (NuevoNombre.trim().isEmpty()) { // trim elimina espacios
             System.out.println("No puede haber un alias vacio");
+            System.out.println();
             return;
         }
         boolean AliasUsado = false;
@@ -142,12 +150,14 @@ public class AdministrarJugadores {
         }
         if (AliasUsado) {
             System.out.println("Alias en uso");
+            System.out.println();
             return;
         }
         for (int i = 0; i < CantJugadores; i++) {
             if (Jugadores[i].getNombreJugador().equalsIgnoreCase(Nombre)) {
                 Jugadores[i].setNombreJugador(NuevoNombre);
                 System.out.println("Alias modificado");
+                System.out.println();
                 return;
             }
         }
@@ -168,6 +178,7 @@ public class AdministrarJugadores {
 
         if (Posicion == -1) {
             System.out.println("Jugador inexistente");
+            System.out.println();
             return;
         }
 

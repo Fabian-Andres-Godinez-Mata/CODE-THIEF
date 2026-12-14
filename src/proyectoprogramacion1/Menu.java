@@ -78,6 +78,7 @@ public class Menu {
     public void SubMenuJugar() {
         int Opcion = 0;
         do {
+            System.out.println();
             System.out.println("=========  PREPARATE  ==========");
             System.out.println("=                              =");
             System.out.println("=  1. Seleccionar jugador      =");
@@ -111,6 +112,7 @@ public class Menu {
 
                 default:
                     System.out.println("Opcion invalida");
+                    System.out.println();
                     break;
             }
 
@@ -123,6 +125,7 @@ public class Menu {
         int Opcion = 0;
 
         do {
+            System.out.println();
             System.out.println("===========  ADMIN  ============");
             System.out.println("=                              =");
             System.out.println("=  1. Mostrar jugadores        =");
@@ -176,6 +179,7 @@ public class Menu {
 
                 default:
                     System.out.println("Opcion invalida");
+                    System.out.println();
                     break;
             }
         } while (Opcion != 7);
@@ -186,6 +190,7 @@ public class Menu {
         int Opcion = 0;
 
         do {
+            System.out.println();
             System.out.println("========  INFORMACION  =========");
             System.out.println("=                              =");
             System.out.println("=  1. Instrucciones del juego  =");
@@ -243,6 +248,7 @@ public class Menu {
 
                 default:
                     System.out.println("Opcion invalida");
+                    System.out.println();
                     break;
             }
         } while (Opcion != 3);
