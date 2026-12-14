@@ -10,7 +10,6 @@ import java.util.Scanner;
  *
  * @author Laptop
  */
-
 // Esta clase se encarga de registrar, buscar, modificar y eliminar cualquier jugador
 //ademas de poder administrar sus estadisticas y el ranking
 public class AdministrarJugadores {
@@ -26,7 +25,7 @@ public class AdministrarJugadores {
     public void Teclado(Scanner teclado) {
         this.teclado = teclado;
     }
-    
+
     // Registra nuevos jugadores y verifica que cumplan con los requisitos
     public void RegistrarJugador() {
         if (CantJugadores < 20) {
@@ -67,7 +66,7 @@ public class AdministrarJugadores {
             System.out.println();
         }
     }
-    
+
     // Muestra una lista clara de los jugadores registrados
     public void MostrarJugadores() {
 
@@ -89,7 +88,7 @@ public class AdministrarJugadores {
         }
 
     }
-    
+
     // Busca jugadores registrados en base a su alias
     public void BuscarJugador() {
         System.out.println("Ingrese el alias del jugador que desea buscar");
@@ -113,7 +112,7 @@ public class AdministrarJugadores {
             System.out.println();
         }
     }
-    
+
     // Permite cambiar el alias de un jugador registrado
     public void ModificarJugador() {
         System.out.println("Ingrese el alias del jugador que desea modificar:");
@@ -162,7 +161,7 @@ public class AdministrarJugadores {
             }
         }
     }
-    
+
     // Permite eliminar a un jugador registrado
     public void EliminarJugadores() {
         System.out.println("Ingrese el alias a eliminar:");
@@ -182,6 +181,12 @@ public class AdministrarJugadores {
             return;
         }
 
+        // Invalida la seleccion si se elimina al jugador seleccionado
+        if (Jugadores[Posicion] == JugadorSeleccionado) {
+            JugadorSeleccionado = null;
+            SeleccionValida = false;
+        }
+
         for (int k = Posicion; k < CantJugadores - 1; k++) {
             Jugadores[k] = Jugadores[k + 1];
         }
@@ -192,7 +197,7 @@ public class AdministrarJugadores {
         System.out.println("Jugador eliminado con exito");
         System.out.println();
     }
-    
+
     // Muestra las estadisticas del jugador a buscar
     public void EstadisticasDeJugador() {
         String Nombre;
@@ -217,7 +222,7 @@ public class AdministrarJugadores {
             System.out.println();
         }
     }
-    
+
     // Ordena y muestra los jugadores segun su mejor puntaje obtenido en partidas recientes
     public void MostrarRanking() {
         if (CantJugadores == 0) {
@@ -245,7 +250,7 @@ public class AdministrarJugadores {
 
         }
     }
-    
+
     // Busca y establece el jugador que jugara 
     public void EscogerJugador() {
         SeleccionValida = false;
@@ -268,9 +273,9 @@ public class AdministrarJugadores {
             System.out.println();
         }
     }
-    
+
     // Verifica la seleccion de jugador y empieza el juego
-    public void EjecutarPartida(){
+    public void EjecutarPartida() {
         if (SeleccionValida) {
             Juego j = new Juego();
             j.IniciarPartida(JugadorSeleccionado);
