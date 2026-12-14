@@ -95,6 +95,8 @@ public class Juego {
 
         System.out.print("Movimiento (W/A/S/D): ");
         String Movimiento = teclado.nextLine();
+        System.out.println();
+        
         int NuevaFila = PosicionF;
         int NuevaColumna = PosicionC;
 
